@@ -756,7 +756,7 @@ void CInput::mPrint(void)
 	printf("%-15s  %.2f\n", m_acFourierBinTag, m_fFourierBin);
 	printf("%-15s  %.2f\n", m_acInitDoseTag, m_fInitDose);
 	printf("%-15s  %.2f\n", m_acFmDoseTag, m_fFmDose);
-	printf("%-15s  %.2f\n", m_acPixelSizeTag, m_fPixelSize);
+	printf("%-15s  %.4f\n", m_acPixelSizeTag, m_fPixelSize);
 	printf("%-15s  %d\n", m_acKvTag, m_iKv);
 	printf("%-15s  %.2f\n", m_acCsTag, m_fCs);
 	printf("%-15s  %.2f\n", m_acAmpContTag, m_fAmpCont);
